@@ -3,6 +3,7 @@ public class AkunBankTest {
         AkunBank bsi = new AkunBank (500000000);
         System.out.println(bsi.showSaldo());
 
-       // System.out.println(bsi.saldo );
+       // System.out.println(bsi.saldo ); 
+       //a
     }
 }
